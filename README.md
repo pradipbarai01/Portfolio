@@ -41,13 +41,11 @@ CampusOne is a unified campus platform for college students — instead of scatt
 
 - HTML
 - CSS
-- JavaScript
 - Python
-- C++
-- Cybersecurity Fundamentals
+- Cybersecurity Enthusiastic 
 - Cloud Computing
-- SOC / Blue Team Concepts
-- Agentic AI & GenAI
+- SOC | Blue Team 
+- Aspiring GEN AI 
 
 ---
 
