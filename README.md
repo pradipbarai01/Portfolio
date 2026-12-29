@@ -2,7 +2,7 @@
 
 Live Website: https://pradipbarai01.github.io/Portfolio/
 
-A professional personal portfolio website showcasing my journey as a Computer Science student, web developer, and aspiring Cybersecurity | Cloud Computing | SOC Blue Team | GenAI professional.
+A professional portfolio website showcasing my journey as a Computer Science student in United University , web developer, and aspiring Cybersecurity | Cloud Computing | SOC Blue Team | Gen AI learner 
 
 ---
 
